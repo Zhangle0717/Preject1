@@ -1,32 +1,40 @@
-# Project1 · 简单网站（复刻版）
+# Project1 · 贺兰山东麓 · 宁夏红酒介绍页
 
-一个只有 HTML + CSS 的单页小网站，从 MDN 官方教学示例复刻而来，用来练手或当作静态站模板。
+一个纯 HTML + CSS 的单页网站，介绍宁夏贺兰山东麓葡萄酒产区：产区地理、风土数据、代表品种、
+荣耀时间线、名庄、品鉴方法与参观信息。无构建步骤、无外部依赖，双击即可打开。
 
-## 来源与许可
+由 MDN 教学示例 [mdn/beginner-html-site-styled](https://github.com/mdn/beginner-html-site-styled)
+（**CC0 1.0 Universal**）改造而来，原 `LICENSE`、`CODE_OF_CONDUCT.md`、`CONTRIBUTING.md`、
+`SECURITY.md` 保留未改动。
 
-| 项 | 内容 |
+## 页面结构
+
+| 区块 | 内容 |
 |---|---|
-| 原仓库 | [mdn/beginner-html-site-styled](https://github.com/mdn/beginner-html-site-styled) |
-| 许可证 | **CC0 1.0 Universal**（公共领域，可自由使用、修改、商用，无需署名） |
-| 复刻日期 | 2026-12-11 |
-
-原项目的 `LICENSE`、`CODE_OF_CONDUCT.md`、`CONTRIBUTING.md`、`SECURITY.md` 一并保留，未做改动。
+| 首屏 | 大标题、产区一句话简介、山形与葡萄园线条插画 |
+| 01 产区 | 两山一河之间的葡萄园、抽象产区示意图、产区数据 |
+| 02 风土 | 海拔 / 日照 / 温差 / 降水 / 土壤 / 灌溉 六项数据 |
+| 03 品种 | 赤霞珠、梅洛、马瑟兰、蛇龙珠、霞多丽、西拉 |
+| 04 荣耀 | 2003–2021 时间线（地理标志、Decanter 金奖、中欧地理标志、综试区） |
+| 05 名庄 | 贺兰晴雪、银色高地、西鸽、留世、张裕摩塞尔十五世、志辉源石、迦南美地、立兰 |
+| 06 品鉴 | 看 / 闻 / 尝 / 配 四步 + 侍酒温度、醒酒、保存小贴士 |
+| 07 参观 | 最佳时节、交通、周边景点、当地美食 |
 
 ## 目录结构
 
 ```
 Project1/
 ├── index.html          # 唯一页面
-├── styles/style.css    # 全部样式
+├── styles/style.css    # 全部样式（酒红 + 香槟金，响应式）
 ├── images/             # 图片资源
-└── LICENSE             # CC0 许可证
+└── README.md
 ```
 
 ## 怎么跑
 
 直接双击 `index.html` 用浏览器打开即可，不需要安装任何依赖。
 
-想用本地服务器（推荐，避免某些浏览器的 file:// 限制）：
+想用本地服务器（推荐，避免某些浏览器的 `file://` 限制）：
 
 ```bash
 npx serve .          # 需要 Node.js
@@ -36,16 +44,15 @@ python -m http.server 8000
 
 然后访问 http://localhost:8000 。
 
-## 可以改什么
+## 设计说明
 
-- `index.html` 里的 `<h1>`、正文和 `<img>` —— 换成你自己的标题、介绍和头像
-- `styles/style.css` 里的颜色、字体、布局 —— 改 `body` 的背景、`h1` 的字号等
-- `images/` 里替换成自己的图片
+- 主色：酒红 `#2b070d` / `#3d0b17`，点缀香槟金 `#c9a227`，正文米白 `#f7f1e6`
+- 标题使用衬线字体栈（Songti SC / Noto Serif SC / SimSun），正文使用无衬线
+- 单页长滚动，锚点导航；滚动进入视口时淡入（`IntersectionObserver`，尊重 `prefers-reduced-motion`）
+- 无图片资源依赖，山形、产区示意图均为内联 SVG
+- 断点：1024 / 860 / 720，窄屏单列堆叠
 
-改完提交推送到 GitHub：
+## 内容说明
 
-```bash
-git add -A
-git commit -m "更新页面内容"
-git push
-```
+产区资料整理自公开信息（产区面积、产量、奖项年份等），数字均为约数，仅作学习演示；
+页面不含任何商业推广，并在页脚标注了理性饮酒提示。

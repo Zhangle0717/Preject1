@@ -1,46 +1,450 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>My test page</title>
-    <link
-      href="http://fonts.googleapis.com/css?family=Open+Sans"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <link href="styles/style.css" rel="stylesheet" type="text/css" />
-  </head>
-  <body>
-    <!-- Please DO NOT edit this content, even to practice editing on GitHub. -->
-    <h1>Mozilla is cool</h1>
-    <img
-      src="images/firefox-icon.png"
-      alt="The Firefox logo: a flaming fox surrounding the Earth."
-    />
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>贺兰山东麓 · 宁夏红酒｜中国葡萄酒的黄金产区</title>
+  <meta name="description" content="贺兰山东麓葡萄酒产区：北纬 38°、海拔 1100 米的砂砾之地，被称作“东方波尔多”。产区风土、代表品种、名庄与荣耀，都在这一页。">
+  <meta name="theme-color" content="#2b070d">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
 
-    <p>At Mozilla, we’re a global community of</p>
+  <!-- 顶部导航 -->
+  <header class="site-nav" id="siteNav">
+    <div class="site-nav__inner">
+      <a class="brand" href="#top">
+        <span class="brand__zh">贺兰山东麓</span>
+        <span class="brand__en">NINGXIA&nbsp;WINE</span>
+      </a>
+      <nav class="site-nav__links" aria-label="页面导航">
+        <a href="#region">产区</a>
+        <a href="#terroir">风土</a>
+        <a href="#grapes">品种</a>
+        <a href="#honors">荣耀</a>
+        <a href="#estates">名庄</a>
+        <a href="#tasting">品鉴</a>
+        <a href="#visit">参观</a>
+      </nav>
+    </div>
+  </header>
 
-    <ul>
-      <!-- changed to list in the tutorial -->
-      <li>technologists</li>
-      <li>thinkers</li>
-      <li>builders</li>
-    </ul>
+  <main id="main">
 
-    <p>
-      working together to keep the Internet alive and accessible, so people
-      worldwide can be informed contributors and creators of the Web. We believe
-      this act of human collaboration across an open platform is essential to
-      individual growth and our collective future.
-    </p>
+    <!-- 01 首屏 -->
+    <section class="hero" id="top">
+      <div class="hero__glow" aria-hidden="true"></div>
 
-    <p>
-      Read the
-      <a href="https://www.mozilla.org/en-US/about/manifesto/"
-        >Mozilla Manifesto</a
-      >
-      to learn even more about the values and principles that guide the pursuit
-      of our mission.
-    </p>
-  </body>
+      <div class="hero__content">
+        <p class="eyebrow">中国 · 宁夏 · 北纬 38°</p>
+        <h1 class="hero__title">贺兰山东麓</h1>
+        <p class="hero__subtitle">东方波尔多 · 中国葡萄酒的未来</p>
+        <p class="hero__lead">
+          贺兰山挡住西北的寒流，黄河送来灌溉的水源，三千小时的日照落在砂砾之上——
+          一片不到两百毫米年降水的干旱土地，长出了中国最受世界瞩目的葡萄园。
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--gold" href="#region">走进产区</a>
+          <a class="btn btn--ghost" href="#estates">名庄巡礼</a>
+        </div>
+      </div>
+
+      <!-- 山形与葡萄园线条插画 -->
+      <figure class="hero__art" aria-hidden="true">
+        <svg viewBox="0 0 1440 420" preserveAspectRatio="none" role="presentation">
+          <defs>
+            <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#c9a227" stop-opacity=".34"/>
+              <stop offset="100%" stop-color="#c9a227" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <!-- 贺兰山脊线 -->
+          <path d="M0 300 L120 250 L210 268 L330 196 L430 236 L520 178 L610 222 L700 168 L790 214 L880 160 L980 206 L1070 150 L1170 198 L1270 140 L1360 190 L1440 150 L1440 420 L0 420 Z"
+                fill="url(#ridge)"/>
+          <path d="M0 300 L120 250 L210 268 L330 196 L430 236 L520 178 L610 222 L700 168 L790 214 L880 160 L980 206 L1070 150 L1170 198 L1270 140 L1360 190 L1440 150"
+                fill="none" stroke="#c9a227" stroke-opacity=".8" stroke-width="1.5"/>
+          <!-- 葡萄园行垄 -->
+          <g stroke="#e6d3a3" stroke-opacity=".22" stroke-width="1">
+            <path d="M0 360 Q360 330 720 360 T1440 360"/>
+            <path d="M0 380 Q360 352 720 380 T1440 380"/>
+            <path d="M0 400 Q360 374 720 400 T1440 400"/>
+          </g>
+        </svg>
+      </figure>
+
+      <a class="scroll-hint" href="#region" aria-label="向下滚动">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- 02 产区 -->
+    <section class="section" id="region">
+      <div class="section__head reveal">
+        <p class="section__num">01</p>
+        <h2 class="section__title">两山一河之间的葡萄园</h2>
+        <p class="section__desc">
+          贺兰山东麓葡萄酒产区位于宁夏回族自治区北部，贺兰山东侧的洪积扇平原上。
+          南起青铜峡，北至石嘴山，葡萄园沿山脚南北绵延约一百五十公里。
+        </p>
+      </div>
+
+      <div class="region">
+        <figure class="region__map reveal" aria-hidden="true">
+          <svg viewBox="0 0 640 420" role="presentation">
+            <defs>
+              <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#7a2438"/>
+                <stop offset="100%" stop-color="#2b070d"/>
+              </linearGradient>
+            </defs>
+            <!-- 贺兰山 -->
+            <g>
+              <path d="M120 70 L180 40 L245 66 L310 34 L380 62 L450 30 L515 58 L575 40 L600 70 L600 150 L120 150 Z"
+                    fill="url(#hill)" opacity=".9"/>
+              <text x="360" y="112" text-anchor="middle" fill="#e6d3a3" font-size="15" letter-spacing="6">贺 兰 山</text>
+            </g>
+            <!-- 葡萄园带 -->
+            <g>
+              <rect x="120" y="168" width="480" height="86" rx="6" fill="#c9a227" fill-opacity=".12" stroke="#c9a227" stroke-opacity=".55"/>
+              <g stroke="#c9a227" stroke-opacity=".45" stroke-width="1">
+                <line x1="140" y1="182" x2="580" y2="182"/>
+                <line x1="140" y1="194" x2="580" y2="194"/>
+                <line x1="140" y1="206" x2="580" y2="206"/>
+                <line x1="140" y1="218" x2="580" y2="218"/>
+                <line x1="140" y1="230" x2="580" y2="230"/>
+                <line x1="140" y1="242" x2="580" y2="242"/>
+              </g>
+              <text x="360" y="300" text-anchor="middle" fill="#e6d3a3" font-size="14" letter-spacing="4">贺兰山东麓产区</text>
+              <text x="360" y="322" text-anchor="middle" fill="#e6d3a3" fill-opacity=".6" font-size="12" letter-spacing="2">洪积扇砂砾地 · 南北约 150 km</text>
+            </g>
+            <!-- 黄河 -->
+            <path d="M90 380 Q220 350 340 384 T620 372" fill="none" stroke="#8fb8c9" stroke-opacity=".85" stroke-width="3"/>
+            <text x="330" y="404" text-anchor="middle" fill="#8fb8c9" font-size="13" letter-spacing="4">黄 河</text>
+          </svg>
+        </figure>
+
+        <div class="region__text reveal">
+          <h3>“东方波尔多”</h3>
+          <p>
+            与法国波尔多同处北纬 38° 上下的葡萄种植黄金带，贺兰山东麓因此获得了
+            “东方波尔多”的称号。但与波尔多不同，这里更干燥、更明亮、昼夜温差更大。
+          </p>
+          <p>
+            2013 年，宁夏被《纽约时报》列入“52 个必去的旅游目的地”；
+            2003 年，贺兰山东麓成为国家地理标志产品保护区；
+            2021 年，国务院批准设立
+            <em>宁夏国家葡萄及葡萄酒产业开放发展综合试验区</em>。
+          </p>
+          <ul class="facts">
+            <li><span>产区范围</span>银川、石嘴山、吴忠、中卫等地山前洪积扇</li>
+            <li><span>种植面积</span>约 60 万亩（全国最大的集中连片酿酒葡萄产区之一）</li>
+            <li><span>年产量</span>约 1.4 亿瓶葡萄酒</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 风土 -->
+    <section class="section section--dark" id="terroir">
+      <div class="section__head reveal">
+        <p class="section__num">02</p>
+        <h2 class="section__title">阳光、砂砾与温差</h2>
+        <p class="section__desc">
+          风土决定了酒的骨架。贺兰山东麓的每一个数字，都写进了酒液里。
+        </p>
+      </div>
+
+      <div class="stats">
+        <article class="stat reveal">
+          <p class="stat__value">1100<small>m</small></p>
+          <h3 class="stat__label">平均海拔</h3>
+          <p class="stat__note">高海拔带来强烈的紫外线与清冽的夜晚，让果皮更厚、香气更浓。</p>
+        </article>
+        <article class="stat reveal">
+          <p class="stat__value">3000<small>h</small></p>
+          <h3 class="stat__label">年日照时数</h3>
+          <p class="stat__note">充足的阳光让糖分充分积累，葡萄成熟得干净而完整。</p>
+        </article>
+        <article class="stat reveal">
+          <p class="stat__value">15<small>℃</small></p>
+          <h3 class="stat__label">昼夜温差</h3>
+          <p class="stat__note">白天积累糖分，夜晚保留酸度——这是宁夏酒“浓郁又平衡”的秘密。</p>
+        </article>
+        <article class="stat reveal">
+          <p class="stat__value">200<small>mm</small></p>
+          <h3 class="stat__label">年降水量</h3>
+          <p class="stat__note">干旱少雨，病害压力极低，葡萄园几乎不需要化学干预。</p>
+        </article>
+        <article class="stat reveal">
+          <p class="stat__value">砂砾<small>土</small></p>
+          <h3 class="stat__label">土壤结构</h3>
+          <p class="stat__note">透水透气的砂砾与灰钙土，迫使根系深扎，结出风味集中的果实。</p>
+        </article>
+        <article class="stat reveal">
+          <p class="stat__value">黄河<small>水</small></p>
+          <h3 class="stat__label">引黄灌溉</h3>
+          <p class="stat__note">靠黄河水限量灌溉，人为控制水分供给，让葡萄不过分“贪长”。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 品种 -->
+    <section class="section" id="grapes">
+      <div class="section__head reveal">
+        <p class="section__num">03</p>
+        <h2 class="section__title">土地上的六个主角</h2>
+        <p class="section__desc">
+          赤霞珠撑起骨架，梅洛负责圆润，马瑟兰成为宁夏的明星，
+          蛇龙珠则带着只有中国才有的故事。
+        </p>
+      </div>
+
+      <div class="grapes">
+        <article class="grape reveal">
+          <h3 class="grape__name">赤霞珠 <span>Cabernet Sauvignon</span></h3>
+          <p class="grape__note">黑加仑、雪松、石墨；单宁坚实，陈年潜力最好。产区种植面积最大的红葡萄品种。</p>
+          <p class="grape__tags"><span>骨架</span><span>陈年</span></p>
+        </article>
+        <article class="grape reveal">
+          <h3 class="grape__name">梅洛 <span>Merlot</span></h3>
+          <p class="grape__note">李子、黑樱桃、巧克力；单宁柔顺，常与赤霞珠混酿，让酒体更圆润易饮。</p>
+          <p class="grape__tags"><span>圆润</span><span>混酿</span></p>
+        </article>
+        <article class="grape reveal">
+          <h3 class="grape__name">马瑟兰 <span>Marselan</span></h3>
+          <p class="grape__note">赤霞珠与歌海娜的后代；紫罗兰、蓝莓、香料感突出，被公认为最适应宁夏风土的品种之一。</p>
+          <p class="grape__tags"><span>明星品种</span><span>香气</span></p>
+        </article>
+        <article class="grape reveal">
+          <h3 class="grape__name">蛇龙珠 <span>Cabernet Gernischt</span></h3>
+          <p class="grape__note">源自法国的古老品种，在中国被广泛种植；青椒、黑莓与草本气息，是“中国味道”的代表。</p>
+          <p class="grape__tags"><span>中国特色</span><span>草本</span></p>
+        </article>
+        <article class="grape reveal">
+          <h3 class="grape__name">霞多丽 <span>Chardonnay</span></h3>
+          <p class="grape__note">柑橘、青苹果与矿物感；宁夏的白葡萄酒以清爽的酸度与干净果味见长。</p>
+          <p class="grape__tags"><span>白葡萄</span><span>清爽</span></p>
+        </article>
+        <article class="grape reveal">
+          <h3 class="grape__name">西拉 <span>Syrah</span></h3>
+          <p class="grape__note">黑胡椒、黑莓与烟熏；在贺兰山东麓温暖的山前地带，能酿出深邃而辛辣的酒。</p>
+          <p class="grape__tags"><span>香料</span><span>深邃</span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 荣耀 -->
+    <section class="section section--dark" id="honors">
+      <div class="section__head reveal">
+        <p class="section__num">04</p>
+        <h2 class="section__title">从无人知晓到世界酒单</h2>
+        <p class="section__desc">二十年间，宁夏葡萄酒完成了从零到世界级奖台的跨越。</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline__item reveal">
+          <span class="timeline__year">2003</span>
+          <div class="timeline__body">
+            <h3>国家地理标志产品</h3>
+            <p>贺兰山东麓成为受保护的国家地理标志葡萄酒产区，产业开始规模化布局。</p>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <span class="timeline__year">2011</span>
+          <div class="timeline__body">
+            <h3>Decanter 世界葡萄酒大赛金奖</h3>
+            <p>贺兰晴雪酒庄的“加贝兰”2009 年份获国际大奖，实现中国葡萄酒在该赛事金奖零的突破，宁夏从此进入国际视野。</p>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <span class="timeline__year">2013</span>
+          <div class="timeline__body">
+            <h3>被世界“看见”</h3>
+            <p>宁夏入选《纽约时报》“52 个必去的旅游目的地”，酒庄旅游开始兴起。</p>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <span class="timeline__year">2020</span>
+          <div class="timeline__body">
+            <h3>中欧地理标志协定</h3>
+            <p>贺兰山东麓葡萄酒被列入中欧地理标志协定保护名录，获得欧盟市场的正式保护。</p>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <span class="timeline__year">2021</span>
+          <div class="timeline__body">
+            <h3>国家葡萄及葡萄酒产业开放发展综合试验区</h3>
+            <p>国务院批准设立综合试验区，宁夏葡萄酒产业上升到国家战略层面。</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 06 名庄 -->
+    <section class="section" id="estates">
+      <div class="section__head reveal">
+        <p class="section__num">05</p>
+        <h2 class="section__title">值得记住的名字</h2>
+        <p class="section__desc">产区内已经聚集了上百家酒庄，以下只是其中一部分。</p>
+      </div>
+
+      <div class="estates">
+        <article class="estate reveal">
+          <h3>贺兰晴雪</h3>
+          <p class="estate__meta">银川 · 西夏区</p>
+          <p>“加贝兰”的故乡，2011 年为中国葡萄酒拿下第一座 Decanter 金奖。</p>
+        </article>
+        <article class="estate reveal">
+          <h3>银色高地</h3>
+          <p class="estate__meta">银川 · 西夏区</p>
+          <p>家族式精品酒庄，以优雅细腻的风格闻名，是国际上最知名的中国酒庄之一。</p>
+        </article>
+        <article class="estate reveal">
+          <h3>西鸽酒庄</h3>
+          <p class="estate__meta">银川 · 永宁县</p>
+          <p>建筑如一枚银色的葡萄叶，大比例有机种植，是产区规模与品质兼具的代表。</p>
+        </article>
+        <article class="estate reveal">
+          <h3>留世酒庄</h3>
+          <p class="estate__meta">银川 · 西夏区</p>
+          <p>与西夏王陵相望，老藤与极低产量，酿酒风格醇厚内敛。</p>
+        </article>
+        <article class="estate reveal">
+          <h3>张裕摩塞尔十五世酒庄</h3>
+          <p class="estate__meta">银川 · 西夏区</p>
+          <p>欧式城堡建筑，以摩塞尔家族命名，是贺兰山东麓最早的大型酒庄之一。</p>
+        </article>
+        <article class="estate reveal">
+          <h3>志辉源石酒庄</h3>
+          <p class="estate__meta">银川 · 西夏区</p>
+          <p>以废矿坑生态修复建园而闻名，建筑与葡萄园都长在砾石之中。</p>
+        </article>
+        <article class="estate reveal">
+          <h3>迦南美地</h3>
+          <p class="estate__meta">银川 · 西夏区</p>
+          <p>名字取自《圣经》，小而专注，酒体带有鲜明的果实与香料层次。</p>
+        </article>
+        <article class="estate reveal">
+          <h3>立兰酒庄</h3>
+          <p class="estate__meta">吴忠 · 青铜峡</p>
+          <p>靠近黄河灌区，风格更显成熟饱满，是产区南段的代表。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 07 品鉴 -->
+    <section class="section section--wine" id="tasting">
+      <div class="section__head reveal">
+        <p class="section__num">06</p>
+        <h2 class="section__title">如何喝一杯贺兰山东麓</h2>
+        <p class="section__desc">浓郁、果味集中、单宁紧实——需要一点耐心与温度。</p>
+      </div>
+
+      <div class="tasting">
+        <article class="step reveal">
+          <span class="step__num">01</span>
+          <h3>看</h3>
+          <p>倒入杯中约三分之一，观察酒液边缘：年轻的红葡萄酒常是深紫红色，陈年后转为砖红。</p>
+        </article>
+        <article class="step reveal">
+          <span class="step__num">02</span>
+          <h3>闻</h3>
+          <p>先静置闻香，再轻轻摇杯。宁夏的赤霞珠与马瑟兰常有黑加仑、紫罗兰、雪松与香料的气息。</p>
+        </article>
+        <article class="step reveal">
+          <span class="step__num">03</span>
+          <h3>尝</h3>
+          <p>入口后让酒液在口中停留几秒，感受单宁与酸度的平衡，以及收尾的长度。</p>
+        </article>
+        <article class="step reveal">
+          <span class="step__num">04</span>
+          <h3>配</h3>
+          <p>搭配宁夏滩羊肉、手抓羊肉或烤羊排；浓郁的红酒配油脂丰富的肉，永远是最稳妥的组合。</p>
+        </article>
+      </div>
+
+      <div class="tips reveal">
+        <div class="tip"><h4>侍酒温度</h4><p>红葡萄酒 16–18 ℃，略低于室温最佳；白葡萄酒 8–10 ℃。</p></div>
+        <div class="tip"><h4>醒酒时间</h4><p>年轻的赤霞珠、马瑟兰建议醒酒 30–60 分钟，让单宁舒展。</p></div>
+        <div class="tip"><h4>保存</h4><p>避光、恒温、平放。开瓶后冷藏密封，3–5 天内喝完。</p></div>
+      </div>
+    </section>
+
+    <!-- 08 参观 -->
+    <section class="section" id="visit">
+      <div class="section__head reveal">
+        <p class="section__num">07</p>
+        <h2 class="section__title">去宁夏，喝一杯</h2>
+        <p class="section__desc">从银川市区出发，一小时车程内就能串起十几家酒庄。</p>
+      </div>
+
+      <div class="visit">
+        <div class="visit__card reveal">
+          <h3>最佳时节</h3>
+          <p>8 月底到 10 月是采收季，葡萄园最漂亮，也是酒庄活动最密集的时候。4–5 月的春季展藤也值得一看。</p>
+        </div>
+        <div class="visit__card reveal">
+          <h3>怎么去</h3>
+          <p>飞抵银川河东机场，沿贺兰山东麓的葡萄酒大道自驾或包车；多数酒庄需要提前预约参观与品鉴。</p>
+        </div>
+        <div class="visit__card reveal">
+          <h3>顺路玩什么</h3>
+          <p>贺兰山岩画、西夏王陵、镇北堡西部影城、沙坡头，都在半天到一天的车程内。</p>
+        </div>
+        <div class="visit__card reveal">
+          <h3>吃什么</h3>
+          <p>宁夏滩羊（手抓羊肉、烤全羊）、烩小吃、枸杞八宝茶——配一瓶本地赤霞珠，是这趟旅程的标配。</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__brand">贺兰山东麓 <span>NINGXIA WINE</span></p>
+      <p class="site-footer__note">
+        理性饮酒 · 未成年人禁止饮酒 · 孕期与服药期间请勿饮酒
+      </p>
+      <p class="site-footer__meta">
+        本页为学习用的演示项目，产区资料整理自公开信息，仅供参考，不构成任何商业宣传。
+      </p>
+      <p class="site-footer__meta">© 2026 · 宁夏红酒介绍页</p>
+    </div>
+  </footer>
+
+  <script>
+    // 滚动淡入：元素进入视口时加 .in
+    (function () {
+      var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var items = document.querySelectorAll('.reveal');
+      if (prefersReduced) {
+        items.forEach(function (el) { el.classList.add('in'); });
+        return;
+      }
+      if (!('IntersectionObserver' in window)) {
+        items.forEach(function (el) { el.classList.add('in'); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+      items.forEach(function (el) { io.observe(el); });
+
+      // 滚动后导航加深
+      var nav = document.getElementById('siteNav');
+      var onScroll = function () {
+        nav.classList.toggle('is-scrolled', window.scrollY > 40);
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+  </script>
+</body>
 </html>
