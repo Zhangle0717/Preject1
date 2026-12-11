@@ -27,6 +27,7 @@ Project1/
 ├── military.html        # 中国国防力量概览 2026
 ├── styles/style.css     # 首页样式（酒红 + 香槟金，响应式）
 ├── styles/military.css  # 国防概览页样式（炭黑 + 钢板灰 + 正红）
+├── images/military/     # 4 张 AI 生成示意图（hero / navy / air / strategic）
 ├── README.md
 └── LICENSE              # CC0 1.0
 ```
@@ -48,6 +49,9 @@ Project1/
 | 07 数据 | 2024–2026 国防预算柱状图、GFP 2026 分项排名 |
 | 08 里程碑 | 2012–2027 时间线（含建军一百年奋斗目标） |
 | 09 和平贡献 | 联合国维和、军费透明、核领域克制 |
+
+配图说明：`images/military/` 下 4 张图均为 **AI 生成示意图，非实拍**，仅用于营造氛围，
+不对应任何具体在役装备型号；页面内的 `figcaption` 也逐张标注了这一点。
 
 ## 怎么跑
 
