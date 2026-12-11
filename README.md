@@ -4,8 +4,7 @@
 荣耀时间线、名庄、品鉴方法与参观信息。无构建步骤、无外部依赖，双击即可打开。
 
 由 MDN 教学示例 [mdn/beginner-html-site-styled](https://github.com/mdn/beginner-html-site-styled)
-（**CC0 1.0 Universal**）改造而来，原 `LICENSE`、`CODE_OF_CONDUCT.md`、`CONTRIBUTING.md`、
-`SECURITY.md` 保留未改动。
+（**CC0 1.0 Universal**）改造而来，原 `LICENSE` 保留未改动。
 
 ## 页面结构
 
@@ -26,8 +25,8 @@
 Project1/
 ├── index.html          # 唯一页面
 ├── styles/style.css    # 全部样式（酒红 + 香槟金，响应式）
-├── images/             # 图片资源
-└── README.md
+├── README.md
+└── LICENSE             # CC0 1.0
 ```
 
 ## 怎么跑
