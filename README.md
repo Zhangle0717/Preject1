@@ -23,16 +23,17 @@
 
 ```
 Project1/
-├── index.html           # 站点首页（宁夏红酒）
-├── military.html        # 中国国防力量概览 2026
-├── styles/style.css     # 首页样式（酒红 + 香槟金，响应式）
-├── styles/military.css  # 国防概览页样式（炭黑 + 钢板灰 + 正红）
-├── images/military/     # 4 张 AI 生成示意图（hero / navy / air / strategic）
+├── index.html               # 站点首页（宁夏红酒）
+├── styles/style.css         # 首页样式（酒红 + 香槟金，响应式）
+├── defense/                 # 中国国防力量概览 2026（独立站点，可单独发布）
+│   ├── index.html
+│   ├── styles/military.css  # 炭黑 + 钢板灰 + 正红
+│   └── images/military/     # 4 张 AI 生成示意图（hero / navy / air / strategic）
 ├── README.md
-└── LICENSE              # CC0 1.0
+└── LICENSE                  # CC0 1.0
 ```
 
-## military.html · 中国国防力量概览
+## defense/ · 中国国防力量概览
 
 独立的单页数据简报，内容全部整理自公开渠道（国防部、财政部、新华社、中国军网、SIPRI、Global Firepower），
 不含任何非公开信息，装备数量类引用第三方估算处均已标注。
@@ -50,8 +51,10 @@ Project1/
 | 08 里程碑 | 2012–2027 时间线（含建军一百年奋斗目标） |
 | 09 和平贡献 | 联合国维和、军费透明、核领域克制 |
 
-配图说明：`images/military/` 下 4 张图均为 **AI 生成示意图，非实拍**，仅用于营造氛围，
+配图说明：`defense/images/military/` 下 4 张图均为 **AI 生成示意图，非实拍**，仅用于营造氛围，
 不对应任何具体在役装备型号；页面内的 `figcaption` 也逐张标注了这一点。
+
+国防页入口是 `defense/index.html`，单独发布时以 `defense/` 为部署目录即可（红酒页不受影响）。
 
 ## 怎么跑
 
